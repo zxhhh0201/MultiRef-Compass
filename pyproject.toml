@@ -1,0 +1,19 @@
+[project]
+name = "multiref-compass"
+version = "0.1.0"
+description = "Unified evaluation toolkit for multi-reference multimodal video generation."
+requires-python = ">=3.10"
+dependencies = [
+  "torch",
+  "torchaudio",
+  "speechbrain",
+  "soundfile",
+  "pyyaml",
+]
+
+[project.scripts]
+multiref-compass = "finaleval.cli:main"
+finaleval = "finaleval.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["finaleval*"]
