@@ -1,5 +1,8 @@
 # MultiRef-Compass
 
+![MultiRef-Compass overview](overall1.png)
+[Dataset](https://huggingface.co/datasets/zxhhhhhh/MultiRef-Compass#data-construction-pipeline)
+
 MultiRef-Compass is an open evaluation toolkit for multi-reference multimodal
 video generation. It is designed to support reproducible, model-agnostic
 assessment of generated videos under text, visual-reference, and
